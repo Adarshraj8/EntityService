@@ -1,0 +1,7 @@
+CREATE TABLE db_constant (
+    id BIGINT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(255) NOT NULL UNIQUE,
+    value VARCHAR(255),
+    create_at DATETIME NOT NULL,
+    updated_at DATETIME NOT NULL
+);
